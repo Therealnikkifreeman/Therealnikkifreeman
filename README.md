@@ -3,9 +3,9 @@
 <h1 align=“center”>The Real Nikki Freeman</h1>
 <h3 align=“center>FictionKin + System</h3>
 
-<h5 align=“left”>She They He</h5>
+<h5 align=“left”>He Him</h5>
 
-<h5 align=“left”>Agender Lesbian</h5>
+<h5 align=“left”>TransMasc </h5>
 
 <h1 align=“center”>BOUNDARIES</h1>
 
